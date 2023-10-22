@@ -1,0 +1,19 @@
+[GENERATED OBJECT FILE]
+b__main.o
+[PROJECT FILES]
+D:\WorkSpace\Ada\ProjectDefault\default.gpr
+20230821144142 68bf81ae28e9309546459d579edbbf62
+[BOUND OBJECT FILES]
+D:\WorkSpace\Ada\ProjectDefault\obj\main.o
+[GENERATED SOURCE FILES]
+b__main.ads
+b__main.adb
+b__main.ali
+[RESULTING OPTIONS]
+-LD:\WorkSpace\Ada\ProjectDefault\obj\
+-LD:\WorkSpace\Ada\ProjectDefault\obj\
+-LC:/msys64/mingw64/lib/gcc/x86_64-w64-mingw32/12.1.0/adalib/
+-static
+-static-libgcc
+C:/msys64/mingw64/lib/gcc/x86_64-w64-mingw32/12.1.0/adalib/libgnat.a
+-Wl,--stack=0x2000000
