@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Use Material Components DayNight theme for XML-based theming -->
+    <style name="Theme.AushadhaJnapaka" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Set the window background to black -->
+        <item name="android:windowBackground">@android:color/black</item>
+
+        <!-- Set default text color to white for readability -->
+        <item name="android:textColor">@android:color/white</item>
+
+        <!-- Optional: Customize colorPrimary, colorSecondary etc. if you want -->
+        <!--
+        <item name="colorPrimary">@color/your_primary_color</item>
+        <item name="colorSecondary">@color/your_secondary_color</item>
+        -->
+    </style>
+
+</resources>
